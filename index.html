@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cosmograph — Hub não-oficial de Honkai: Star Rail</title>
+<meta name="description" content="Cosmograph é um hub de fã para Honkai: Star Rail — calculadora de relíquias, guias de build, tier list e calendário de eventos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Manrope:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="warp-noise" aria-hidden="true"></div>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a href="#top" class="logo">
+      <span class="logo-mark" aria-hidden="true">✦</span>
+      <span class="logo-word">COSMOGRAPH</span>
+    </a>
+    <nav class="main-nav" aria-label="Navegação principal">
+      <a href="#recursos">Recursos</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a href="#contato" class="btn btn-ghost btn-small">Inscreva-se</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <canvas id="starmap" aria-hidden="true"></canvas>
+    <div class="wrap hero-inner">
+      <p class="eyebrow">Hub não-oficial · Honkai: Star Rail</p>
+      <h1 class="hero-title">Sua rota pelo universo,<br>mapeada em detalhe.</h1>
+      <p class="hero-sub">Cosmograph reúne calculadora de relíquias, guias de build e tier lists testadas pela comunidade — tudo num só painel de bordo, para você decidir cada parada da sua jornada.</p>
+      <div class="hero-actions">
+        <a href="#contato" class="btn btn-primary">Inscreva-se na lista de espera</a>
+        <a href="#recursos" class="btn btn-outline">Saiba mais</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- RECURSOS -->
+  <section id="recursos" class="section">
+    <div class="wrap">
+      <div class="station">
+        <span class="station-num">Estação 01</span>
+        <h2 class="section-title">Módulos de bordo</h2>
+      </div>
+      <p class="section-lede">Cada módulo cobre uma decisão que todo Trailblazer enfrenta — do inventário de relíquias ao próximo banner.</p>
+
+      <div class="card-grid">
+        <article class="card">
+          <span class="card-icon" aria-hidden="true">◈</span>
+          <h3>Calculadora de Relíquias</h3>
+          <p>Avalie o potencial real de uma relíquia por personagem, com pontuação por sub-status e comparação rápida entre peças.</p>
+        </article>
+        <article class="card">
+          <span class="card-icon" aria-hidden="true">✦</span>
+          <h3>Guias de Build</h3>
+          <p>Rotas de build revisadas pela comunidade para cada Trilha, com prioridades de stats e conjuntos recomendados.</p>
+        </article>
+        <article class="card">
+          <span class="card-icon" aria-hidden="true">◆</span>
+          <h3>Tier List</h3>
+          <p>Rankings atualizados a cada patch, separados por conteúdo — Simulação, Abismo e exploração de mapa.</p>
+        </article>
+        <article class="card">
+          <span class="card-icon" aria-hidden="true">✧</span>
+          <h3>Calendário de Eventos</h3>
+          <p>Prazos de banners, códigos de resgate e eventos, organizados numa linha do tempo simples.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE -->
+  <section id="sobre" class="section section-alt">
+    <div class="wrap about-inner">
+      <div class="station">
+        <span class="station-num">Estação 02</span>
+        <h2 class="section-title">Sobre o projeto</h2>
+      </div>
+      <p class="section-lede">Cosmograph nasceu de um problema comum: abrir seis abas diferentes só para decidir se vale a pena investir numa relíquia. É um projeto de fã, construído por um desenvolvedor que também joga — sem fins comerciais, sem afiliação oficial, só a ideia de deixar as decisões do dia a dia mais simples.</p>
+      <p class="section-lede">Este site está em construção. A lista de espera abaixo avisa quando os primeiros módulos ficarem disponíveis.</p>
+    </div>
+  </section>
+
+  <!-- CONTATO -->
+  <section id="contato" class="section">
+    <div class="wrap contact-inner">
+      <div class="station">
+        <span class="station-num">Estação 03</span>
+        <h2 class="section-title">Contato</h2>
+      </div>
+      <p class="section-lede">Dúvidas, sugestões de feature ou quer entrar na lista de espera? Deixe uma mensagem.</p>
+
+      <div class="contact-grid">
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="field">
+            <label for="name">Nome</label>
+            <input type="text" id="name" name="name" required autocomplete="name">
+          </div>
+          <div class="field">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" required autocomplete="email">
+          </div>
+          <div class="field">
+            <label for="message">Mensagem</label>
+            <textarea id="message" name="message" rows="4" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Enviar mensagem</button>
+          <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+        </form>
+
+        <div class="station-lookup">
+          <h3>Estação de embarque</h3>
+          <p class="lookup-copy">Toda jornada começa em algum lugar. Informe seu CEP para marcar a sua no mapa.</p>
+          <div class="lookup-field">
+            <label for="cep" class="sr-only">CEP</label>
+            <input type="text" id="cep" inputmode="numeric" placeholder="00000-000" maxlength="9">
+            <button type="button" id="cep-btn" class="btn btn-outline btn-small">Localizar</button>
+          </div>
+          <p id="cep-result" class="cep-result" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p class="footer-brand"><span aria-hidden="true">✦</span> Cosmograph</p>
+    <p class="footer-disclaimer">Projeto não-oficial, feito por fãs. Honkai: Star Rail é marca de HoYoverse / Cognosphere Pte. Ltd. Sem afiliação oficial.</p>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
