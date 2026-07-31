@@ -1,0 +1,24 @@
+.site-footer {
+  border-top: 1px solid var(--border);
+  padding: 36px 0;
+}
+
+.footer-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.footer-brand {
+  font-family: var(--font-display);
+  margin: 0;
+  color: var(--gold-bright);
+  font-size: 0.95rem;
+}
+
+.footer-disclaimer {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  max-width: 62ch;
+}

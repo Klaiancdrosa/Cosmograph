@@ -1,6 +1,5 @@
-// ===== Hero starmap animation =====
-(function starmap() {
-  const canvas = document.getElementById("starmap");
+
+(function starmap() {  const canvas = document.getElementById("starmap");
   if (!canvas) return;
   const ctx = canvas.getContext("2d");
   const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
@@ -27,8 +26,6 @@
       speed: Math.random() * 0.015 + 0.005,
     }));
   }
-
-  // A handful of stars are linked with faint route lines, evoking a star chart.
   function linkedPairs() {
     const pairs = [];
     const n = Math.min(stars.length, 40);
@@ -78,7 +75,6 @@
   draw();
 })();
 
-// ===== Contact form =====
 (function contactForm() {
   const form = document.getElementById("contact-form");
   const feedback = document.getElementById("form-feedback");
@@ -98,7 +94,6 @@
   });
 })();
 
-// ===== Estação de embarque (ViaCEP lookup) =====
 (function cepLookup() {
   const input = document.getElementById("cep");
   const button = document.getElementById("cep-btn");
